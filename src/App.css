@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.app-container {
+  background-color: white;
+  padding: 2rem;
+}
